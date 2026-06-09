@@ -1,6 +1,6 @@
 # BetaPID — Next.js + Supabase
 
-IoT hardware e-commerce platform migrated from Laravel + MySQL to **Next.js 15 (App Router) + Supabase**.
+IoT hardware e-commerce platform and AI editor platform **Next.js 15 (App Router) + Supabase**.
 
 ---
 
@@ -115,8 +115,8 @@ src/
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/your-org/betapid-frontend.git
-cd betapid-frontend
+git clone "From the github link"
+cd "to clone project"
 npm install
 ```
 
@@ -200,16 +200,3 @@ vercel deploy
 Set all environment variables in the Vercel dashboard. Update `NEXT_PUBLIC_APP_URL` to your production domain, and configure SSLCommerz to use your production URLs for the callback endpoints.
 
 ---
-
-## Migration Summary (Laravel → Next.js)
-
-| Laravel | Next.js + Supabase |
-|---|---|
-| PHP Session cart | Zustand + localStorage |
-| Blade templates | React Server + Client Components |
-| Eloquent ORM | Supabase JS client |
-| Auth middleware | `middleware.ts` + Supabase RLS |
-| `Storage::disk('public')` | Supabase Storage bucket |
-| `config/sslcommerz.php` | `.env.local` + Route Handler |
-| Role middleware | `requireAdmin()` + RLS policies |
-| MySQL migrations | Supabase SQL migrations |
